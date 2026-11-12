@@ -1,8 +1,12 @@
+tap "b451c/quickmd", trusted: { casks: ["quickmd"] }
+tap "lerboe/tap"
 tap "xoshbin/asyar", "https://github.com/Xoshbin/homebrew-asyar", trusted: true
 # Cross-platform make
 brew "cmake"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
 # GitHub command-line tool
 brew "gh"
 # Open-source, cross-platform JavaScript runtime environment
@@ -39,12 +43,16 @@ cask "gimp"
 cask "github"
 # 2D and 3D game engine
 cask "godot"
+# Web browser
+cask "google-chrome"
 # Tool to prevent the system from going into sleep mode
 cask "keepingyouawake"
 # Collection of alternate languages for LibreOffice
 cask "libreoffice-language-pack"
-# Modpack for Minecraft 1.7.10 and 1.8.9
+# Minecraft modpack
 cask "lunar-client"
+# Light-weight native SoundCloud app
+cask "lerboe/tap/nuage", trusted: true
 # Knowledge base that works on top of a local folder of plain text Markdown files
 cask "obsidian"
 # Replacement for Docker Desktop
@@ -55,6 +63,8 @@ cask "raycast"
 cask "stats"
 # Native database client for many database types
 cask "tablepro"
+# JDK from the Eclipse Foundation (Adoptium)
+cask "temurin@21"
 # Open-source code editor
 cask "visual-studio-code"
 # Multimedia player

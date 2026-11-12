@@ -7,6 +7,8 @@
 // custom settings, run `zed: open default settings` from the
 // command palette
 {
+  "use_system_window_tabs": false,
+  "window_title_format": "${projectName}${separator}${fileName}",
   "session": {
     "trust_all_worktrees": true
   },
@@ -31,7 +33,10 @@
   "icon_theme": "JetBrains New UI Icons (Dark)",
   "vim_mode": false,
   "edit_predictions": {
-    "provider": "zed",
+    "zed": {
+      "prediction_debounce": 100
+    },
+    "provider": "copilot",
     "disabled_globs": [
       ".env",
       "translated_string.py",
@@ -41,6 +46,9 @@
   },
   "show_edit_predictions": true,
   "agent": {
+    "threads_sidebar": {
+      "auto_open": false
+    },
     "tool_permissions": {
       "default": "allow"
     },
