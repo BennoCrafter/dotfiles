@@ -100,6 +100,7 @@
       "show_edit_predictions": true
     },
     "Python": {
+      "show_edit_predictions": false,
       "language_servers": ["ruff", "pyright"],
       "format_on_save": "on",
       "formatter": {

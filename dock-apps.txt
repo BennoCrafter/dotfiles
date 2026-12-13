@@ -7,8 +7,5 @@
 /Applications/Zed.app
 /System/Applications/Utilities/Terminal.app
 /Applications/GitHub Desktop.app
-/System/Applications/Notes.app
 /Applications/Screenshot Studio.app
-/System/Applications/Passwords.app
 /System/Applications/System Settings.app
-/System/Applications/Photos.app
